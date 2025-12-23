@@ -10,7 +10,7 @@ def visualize_paths(grid, agents, joint_plan, save_path=None):
     # Draw grid cells 
     for y in range(h):
         for x in range(w):
-            color = 'black' if grid[y][x] == '@' else 'white'
+            color = 'black' if grid[y][x] != '.' else 'white'
             rect = plt.Rectangle(
                 (x, h - y - 1), 1, 1,
                 facecolor=color,
@@ -114,3 +114,4 @@ def visualize_paths_time(grid, agents, joint_plan, save_path=None):
     else:
         plt.show()
     plt.close()
+
