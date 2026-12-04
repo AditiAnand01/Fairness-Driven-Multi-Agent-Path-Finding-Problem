@@ -10,4 +10,17 @@ are rational, we develop a mechanism and demonstrate that it is a dominant strat
 and individually rational. We conduct a number of solution methodologies highlighting the effectiveness and
 efficiency of the proposed solution approaches.
 
+This repository contains the official Implementation of the paper Fairness Driven Multi-Agent Path Finding Problem published in the 18th International Conference on Agents and Artificial Intelligence.
 
+## How to Cite
+
+If you use this work in your research, please cite our paper:
+
+```bibtex
+@misc{anand2026fairness,
+  author = {Anand, Aditi and Ali, Dildar and Banerjee, Suman},
+  year   = {2026},
+  title  = {Fairness Driven Multi-Agent Path Finding Problem},
+  doi    = {10.48550/arXiv.2601.10123}
+}
+```
